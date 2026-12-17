@@ -165,18 +165,20 @@
             <h2 class="text-uppercase text-center text-secondary mb-0">Contact Me<br><br></h2>
             <div class="row">
                 <div class="col-lg-8 mx-auto">
-                    <form id="contactForm" name="sentMessage" novalidate="novalidate">
+                    <form id="contactForm" name="sentMessage" action="https://formspree.io/f/myejpobo" method="POST">
+                        <input type="hidden" name="_subject" value="Message to Kevin Baumann">
+                        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
                         <div class="control-group">
-                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="text" id="firstName" required="true" placeholder="Name"><label class="form-label">Name</label><small class="form-text text-danger help-block"></small></div>
+                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="text" id="firstName" name="name" required="true" placeholder="Name"><label class="form-label">Name</label><small class="form-text text-danger help-block"></small></div>
                         </div>
                         <div class="control-group">
-                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="email" id="email" required="true" placeholder="Email Address"><label class="form-label">Email Address</label><small class="form-text text-danger help-block"></small></div>
+                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="email" id="email" name="email" required="true" placeholder="Email Address"><label class="form-label">Email Address</label><small class="form-text text-danger help-block"></small></div>
                         </div>
                         <div class="control-group">
-                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="tel" id="phone" required="true" placeholder="Phone Number"><label class="form-label">Phone Number</label><small class="form-text text-danger help-block"></small></div>
+                            <div class="mb-0 form-floating controls pb-2"><input class="form-control" type="tel" id="phone" name="phone" required="true" placeholder="Phone Number"><label class="form-label">Phone Number</label><small class="form-text text-danger help-block"></small></div>
                         </div>
                         <div class="control-group">
-                            <div class="mb-5 form-floating controls pb-2"><textarea class="form-control" id="message" required="true" placeholder="Message" style="height: 150px;"></textarea><label class="form-label">Message</label><small class="form-text text-danger help-block"></small></div>
+                            <div class="mb-5 form-floating controls pb-2"><textarea class="form-control" id="message" name="message" required="true" placeholder="Message" style="height: 150px;"></textarea><label class="form-label">Message</label><small class="form-text text-danger help-block"></small></div>
                         </div>
                         <div id="success"></div>
                         <div><button class="btn btn-primary btn-xl btnSubmit" id="sendMessageButton" type="submit">Send</button></div>
@@ -588,74 +590,41 @@
     </script>
 
     <script>
+        // Contact form posts to Formspree (https://formspree.io). No credentials live in this file:
+        // the form ID in the action URL is public and only lets visitors submit to it.
         $(function() {
-            $(".btnSubmit").click(function(e) {
-                event.preventDefault(event);
-                var name = $("#firstName").val().trim();
-                var email = $("#email").val().trim();
-                var phone = $("#phone").val().trim();
-                var subject = "Message to Kevin Baumann";
-                var message = $("#message").val();
+            var form = document.getElementById("contactForm");
+            var status = document.getElementById("confirm-message");
+            var button = document.getElementById("sendMessageButton");
 
-                console.log("Name: ", name);
-                console.log("Email: ", email);
-                console.log("Phone: ", phone);
-                console.log("Message: ", message);
-
-                if ((email && name && subject && message && phone) !== "") {
-                    document.getElementById("confirm-message").innerHTML = "Message succesfully sent!!";
+            form.addEventListener("submit", function(e) {
+                e.preventDefault();
+                if (!form.checkValidity()) {
+                    form.reportValidity();
+                    return;
                 }
-                sendEmail(name, email, subject, message, phone);
+                button.disabled = true;
+                status.textContent = "Sending...";
 
+                fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form),
+                    headers: { "Accept": "application/json" }
+                }).then(function(response) {
+                    if (response.ok) {
+                        status.textContent = "Message successfully sent!";
+                        form.reset();
+                    } else {
+                        status.textContent = "Sorry, something went wrong. Please email me directly.";
+                    }
+                }).catch(function() {
+                    status.textContent = "Sorry, something went wrong. Please email me directly.";
+                }).finally(function() {
+                    button.disabled = false;
+                });
             });
         });
-
-        function sendEmail(name, email, subject, message, phone) {
-            Email.send({
-                Host: "smtp.gmail.com",
-                Username: 'baumannkev@gmail.com',
-                Password: "aipodisikqqzckav",
-                To: "baumannkev@gmail.com",
-                // To: "nuestrasaludinfo@gmail.com",
-                From: email,
-                Subject: subject,
-                Body: `<p> ${name} sent a message!</p></br>
-            <div style="text-align:center">
-                <h2>Phone: ${phone}</h2>
-              <h2 style="text-align:center">Message:</h2></br>
-              <div><h3 style="text-align:center"></h3><h4>${message}</h4></div>
-              </div>
-            </div>`,
-            });
-        }
-
-        // Import the functions you need from the SDKs you need
-        import {
-            initializeApp
-        } from "firebase/app";
-        import {
-            getAnalytics
-        } from "firebase/analytics";
-        // TODO: Add SDKs for Firebase products that you want to use
-        // https://firebase.google.com/docs/web/setup#available-libraries
-
-        // Your web app's Firebase configuration
-        // For Firebase JS SDK v7.20.0 and later, measurementId is optional
-        const firebaseConfig = {
-            apiKey: "AIzaSyCg-PjbSoWs6W0aPUoh0f0UpWordSsCTQw",
-            authDomain: "kevintennis-5206c.firebaseapp.com",
-            projectId: "kevintennis-5206c",
-            storageBucket: "kevintennis-5206c.appspot.com",
-            messagingSenderId: "810956499198",
-            appId: "1:810956499198:web:7c8091bb51a086990f5daf",
-            measurementId: "G-747CWQ9730"
-        };
-
-        // Initialize Firebase
-        const app = initializeApp(firebaseConfig);
-        const analytics = getAnalytics(app);
     </script>
-    <script src="https://smtpjs.com/v3/smtp.js"></script>
 
 </body>
 
