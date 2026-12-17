@@ -442,7 +442,7 @@ body.site {
     box-shadow: var(--shadow-lg);
 }
 .about-copy p { font-size: 1.075rem; }
-.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-top: 2rem; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 2rem; }
 .fact {
     background: var(--surface);
     border: 1px solid var(--line);
