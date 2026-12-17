@@ -1,466 +1,139 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
-    <title>Kevin Baumann</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art · Kevin Baumann</title>
+    <meta name="description" content="Digital art, paintings and drawings by Kevin Baumann.">
+    <meta name="theme-color" content="#0f172a">
 
-    <!-- Favicons -->
-    <link href="Images/logo.png" rel="icon">
-
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.0/jquery.min.js"></script>
-
+    <link href="Images/logo/2.png" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap">
     <link rel="stylesheet" href="assets/bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat:400,700">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic">
     <link rel="stylesheet" href="assets/fonts/font-awesome.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="css/site.css">
 </head>
 
-<body id="page-top" data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-offset="72">
-    <nav class="navbar navbar-light navbar-expand-lg fixed-top bg-secondary text-uppercase" id="mainNav">
-        <div class="container"><a class="navbar-brand" href="#page-top">
-                <a href="index.html" style="text-decoration: none; color: white">
-                    <div>
-                        <h1 id="typedtext">Kevin Baumann</h1>
-                    </div>
-                </a>
-            </a><button data-bs-toggle="collapse" data-bs-target="#navbarResponsive"
-                class="navbar-toggler text-white bg-primary navbar-toggler-right text-uppercase rounded"
-                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"><i
-                    class="fa fa-bars"></i></button>
-            <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded"
-                            href="index.html">Portfolio</a></li>
-                    <li class="nav-item mx-0 mx-lg-1"><a class="nav-link py-3 px-0 px-lg-3 rounded" href="/CV_Kevin Baumann.pdf"
-                            download="resume">Resume</a></li>
+<body class="site" id="page-top">
+    <nav class="site-nav" id="siteNav" aria-label="Main">
+        <div class="container">
+            <a class="brand" href="index.html"><span class="brand-mark">KB</span>Kevin Baumann</a>
+            <button class="nav-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
+            <div class="nav-menu collapse" id="navMenu">
+                <ul class="nav-links">
+                    <li><a href="index.html#portfolio">Work</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                    <li><a class="active" href="extra.html" aria-current="page">Art</a></li>
+                    <li><a class="nav-cta" href="/CV_Kevin Baumann.pdf" download="resume"><i class="fa fa-download"></i>&nbsp; Resume</a></li>
                 </ul>
             </div>
         </div>
     </nav>
 
-    <hr class="featurette-divider">
-    <section data-aos="fade-down" data-aos-duration="600" data-aos-delay="500" data-aos-once="true" id="portfolio"
-        class="portfolio">
+    <header class="page-header">
         <div class="container">
-            <h2 class="text-uppercase text-center text-secondary">Art<br></h2>
-            <ul class="nav nav-tabs" id="myTab" role="tablist">
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link active" id="digital-tab" data-bs-toggle="tab" data-bs-target="#digital"
-                        type="button" role="tab" aria-controls="digital" aria-selected="true">Digital</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" id="paintings-tab" data-bs-toggle="tab" data-bs-target="#paintings"
-                        type="button" role="tab" aria-controls="paintings" aria-selected="true">Paintings</button>
-                </li>
-                <li class="nav-item" role="presentation">
-                    <button class="nav-link" id="drawings-tab" data-bs-toggle="tab" data-bs-target="#drawings"
-                        type="button" role="tab" aria-controls="drawings" aria-selected="false">Drawings</button>
-                </li>
-            </ul>
-            <div class="tab-content" id="myTabContent">
-                <div class="tab-pane fade show active" id="digital" role="tabpanel" aria-labelledby="digital-tab">
-                    <div class="row">
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid"
-                                    src="Images/art/Digital/City SkyLine Project IT 10 Blender.png">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/logo.png">
-                            </a></div>
+            <span class="eyebrow">Extra</span>
+            <h1>Art</h1>
+            <p>Digital work, paintings and drawings I've made over the years. Click any piece to see it full size.</p>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="container">
+                <ul class="nav gallery-tabs" id="artTabs" role="tablist">
+                    <li class="nav-item" role="presentation"><button class="nav-link active" id="digital-tab" data-bs-toggle="tab" data-bs-target="#digital" type="button" role="tab" aria-controls="digital" aria-selected="true">Digital</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="paintings-tab" data-bs-toggle="tab" data-bs-target="#paintings" type="button" role="tab" aria-controls="paintings" aria-selected="false">Paintings</button></li>
+                    <li class="nav-item" role="presentation"><button class="nav-link" id="drawings-tab" data-bs-toggle="tab" data-bs-target="#drawings" type="button" role="tab" aria-controls="drawings" aria-selected="false">Drawings</button></li>
+                </ul>
+                <div class="tab-content">
+                    <div class="tab-pane fade show active gallery" id="digital" role="tabpanel" aria-labelledby="digital-tab">
+                        <div class="gallery-item"><a href="Images/art/Digital/City SkyLine Project IT 10 Blender.png" target="_blank" rel="noopener"><figure><img src="Images/art/Digital/City SkyLine Project IT 10 Blender.png" alt="City SkyLine Project IT 10 Blender" loading="lazy"><figcaption>City SkyLine Project IT 10 Blender</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/logo.png" target="_blank" rel="noopener"><figure><img src="Images/logo.png" alt="Site logo" loading="lazy"><figcaption>Site logo</figcaption></figure></a></div>
                     </div>
-                </div>
-                <div class="tab-pane fade" id="paintings" role="tabpanel" aria-labelledby="paintings-tab">
-                    <div class="row">
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Arnold.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Black Ops 1.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Charlie Brown.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Charlie Browns Girlfriend.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Daffy Duck.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Daisy.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Deadshot.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Ezio Auditore.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Donald Duck.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Marvin The Martian.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Mickey Mouse.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Pajaro Loco.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/popeye.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Sally Brown.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Stitch.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Taz.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Trump.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Tweety Bird.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/Winnie The Pooh.jpg">
-                            </a></div>
+                    <div class="tab-pane fade gallery" id="paintings" role="tabpanel" aria-labelledby="paintings-tab">
+                        <div class="gallery-item"><a href="Images/art/Arnold.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Arnold.jpg" alt="Arnold" loading="lazy"><figcaption>Arnold</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Black Ops 1.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Black Ops 1.jpg" alt="Black Ops 1" loading="lazy"><figcaption>Black Ops 1</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Charlie Brown.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Charlie Brown.jpg" alt="Charlie Brown" loading="lazy"><figcaption>Charlie Brown</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Charlie Browns Girlfriend.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Charlie Browns Girlfriend.jpg" alt="Charlie Browns Girlfriend" loading="lazy"><figcaption>Charlie Browns Girlfriend</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Daffy Duck.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Daffy Duck.jpg" alt="Daffy Duck" loading="lazy"><figcaption>Daffy Duck</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Daisy.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Daisy.jpg" alt="Daisy" loading="lazy"><figcaption>Daisy</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Deadshot.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Deadshot.jpg" alt="Deadshot" loading="lazy"><figcaption>Deadshot</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Ezio Auditore.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Ezio Auditore.jpg" alt="Ezio Auditore" loading="lazy"><figcaption>Ezio Auditore</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Donald Duck.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Donald Duck.jpg" alt="Donald Duck" loading="lazy"><figcaption>Donald Duck</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Marvin The Martian.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Marvin The Martian.jpg" alt="Marvin The Martian" loading="lazy"><figcaption>Marvin The Martian</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Mickey Mouse.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Mickey Mouse.jpg" alt="Mickey Mouse" loading="lazy"><figcaption>Mickey Mouse</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Pajaro Loco.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Pajaro Loco.jpg" alt="Pajaro Loco" loading="lazy"><figcaption>Pajaro Loco</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/popeye.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/popeye.jpg" alt="popeye" loading="lazy"><figcaption>popeye</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Sally Brown.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Sally Brown.jpg" alt="Sally Brown" loading="lazy"><figcaption>Sally Brown</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Stitch.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Stitch.jpg" alt="Stitch" loading="lazy"><figcaption>Stitch</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Taz.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Taz.jpg" alt="Taz" loading="lazy"><figcaption>Taz</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Trump.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Trump.jpg" alt="Trump" loading="lazy"><figcaption>Trump</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Tweety Bird.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Tweety Bird.jpg" alt="Tweety Bird" loading="lazy"><figcaption>Tweety Bird</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/Winnie The Pooh.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/Winnie The Pooh.jpg" alt="Winnie The Pooh" loading="lazy"><figcaption>Winnie The Pooh</figcaption></figure></a></div>
                     </div>
-                </div>
-                <div class="tab-pane fade" id="drawings" role="tabpanel" aria-labelledby="drawings-tab">
-                    <div class="row">
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/1800s Boston.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Big Ben.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Bugs Bunny.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Clumsy Smurf.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Connor Kenway.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Eiffel Tower.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Dodge Ram.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Edward Kenway.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Elmer Fudd.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Florence.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Foghorn Leghorn.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Garfield.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Hagia Sophia.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Homer Simpson.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings//Junior.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Killer Croc.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Lady Smurf.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Mac and Tosh.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Michael De Santa.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Papa Smurf.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Pepe Le Pew.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Peter Griffin.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Porky Pig.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Road Runner.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Santa Minion.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Smart Smurf.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Speedy Gonzales.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Stewie 2.0.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Stewie.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Sylvester.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/The Joker.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Thumper.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Tinker Bell.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Westminster Abby.jpg">
-                            </a></div>
-                        <div class="col-md-6 col-lg-4"><a class="d-block mx-auto">
-                                <div class="d-flex portfolio-item-caption position-absolute h-100 w-100">
-                                    <div class="text-center text-white my-auto portfolio-item-caption-content w-100"><i
-                                            class="fa fa-search-plus fa-3x"></i></div>
-                                </div><img class="img-fluid" src="Images/art/drawings/Yotomite Sam.jpg">
-                            </a></div>
+                    <div class="tab-pane fade gallery" id="drawings" role="tabpanel" aria-labelledby="drawings-tab">
+                        <div class="gallery-item"><a href="Images/art/drawings/1800s Boston.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/1800s Boston.jpg" alt="1800s Boston" loading="lazy"><figcaption>1800s Boston</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Big Ben.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Big Ben.jpg" alt="Big Ben" loading="lazy"><figcaption>Big Ben</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Bugs Bunny.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Bugs Bunny.jpg" alt="Bugs Bunny" loading="lazy"><figcaption>Bugs Bunny</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Clumsy Smurf.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Clumsy Smurf.jpg" alt="Clumsy Smurf" loading="lazy"><figcaption>Clumsy Smurf</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Connor Kenway.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Connor Kenway.jpg" alt="Connor Kenway" loading="lazy"><figcaption>Connor Kenway</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Eiffel Tower.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Eiffel Tower.jpg" alt="Eiffel Tower" loading="lazy"><figcaption>Eiffel Tower</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Dodge Ram.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Dodge Ram.jpg" alt="Dodge Ram" loading="lazy"><figcaption>Dodge Ram</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Edward Kenway.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Edward Kenway.jpg" alt="Edward Kenway" loading="lazy"><figcaption>Edward Kenway</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Elmer Fudd.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Elmer Fudd.jpg" alt="Elmer Fudd" loading="lazy"><figcaption>Elmer Fudd</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Florence.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Florence.jpg" alt="Florence" loading="lazy"><figcaption>Florence</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Foghorn Leghorn.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Foghorn Leghorn.jpg" alt="Foghorn Leghorn" loading="lazy"><figcaption>Foghorn Leghorn</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Garfield.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Garfield.jpg" alt="Garfield" loading="lazy"><figcaption>Garfield</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Hagia Sophia.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Hagia Sophia.jpg" alt="Hagia Sophia" loading="lazy"><figcaption>Hagia Sophia</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Homer Simpson.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Homer Simpson.jpg" alt="Homer Simpson" loading="lazy"><figcaption>Homer Simpson</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Junior.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Junior.jpg" alt="Junior" loading="lazy"><figcaption>Junior</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Killer Croc.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Killer Croc.jpg" alt="Killer Croc" loading="lazy"><figcaption>Killer Croc</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Lady Smurf.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Lady Smurf.jpg" alt="Lady Smurf" loading="lazy"><figcaption>Lady Smurf</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Mac and Tosh.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Mac and Tosh.jpg" alt="Mac and Tosh" loading="lazy"><figcaption>Mac and Tosh</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Michael De Santa.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Michael De Santa.jpg" alt="Michael De Santa" loading="lazy"><figcaption>Michael De Santa</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Papa Smurf.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Papa Smurf.jpg" alt="Papa Smurf" loading="lazy"><figcaption>Papa Smurf</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Pepe Le Pew.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Pepe Le Pew.jpg" alt="Pepe Le Pew" loading="lazy"><figcaption>Pepe Le Pew</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Peter Griffin.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Peter Griffin.jpg" alt="Peter Griffin" loading="lazy"><figcaption>Peter Griffin</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Porky Pig.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Porky Pig.jpg" alt="Porky Pig" loading="lazy"><figcaption>Porky Pig</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Road Runner.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Road Runner.jpg" alt="Road Runner" loading="lazy"><figcaption>Road Runner</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Santa Minion.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Santa Minion.jpg" alt="Santa Minion" loading="lazy"><figcaption>Santa Minion</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Smart Smurf.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Smart Smurf.jpg" alt="Smart Smurf" loading="lazy"><figcaption>Smart Smurf</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Speedy Gonzales.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Speedy Gonzales.jpg" alt="Speedy Gonzales" loading="lazy"><figcaption>Speedy Gonzales</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Stewie 2.0.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Stewie 2.0.jpg" alt="Stewie 2.0" loading="lazy"><figcaption>Stewie 2.0</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Stewie.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Stewie.jpg" alt="Stewie" loading="lazy"><figcaption>Stewie</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Sylvester.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Sylvester.jpg" alt="Sylvester" loading="lazy"><figcaption>Sylvester</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/The Joker.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/The Joker.jpg" alt="The Joker" loading="lazy"><figcaption>The Joker</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Thumper.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Thumper.jpg" alt="Thumper" loading="lazy"><figcaption>Thumper</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Tinker Bell.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Tinker Bell.jpg" alt="Tinker Bell" loading="lazy"><figcaption>Tinker Bell</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Westminster Abby.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Westminster Abby.jpg" alt="Westminster Abby" loading="lazy"><figcaption>Westminster Abby</figcaption></figure></a></div>
+                        <div class="gallery-item"><a href="Images/art/drawings/Yotomite Sam.jpg" target="_blank" rel="noopener"><figure><img src="Images/art/drawings/Yotomite Sam.jpg" alt="Yotomite Sam" loading="lazy"><figcaption>Yotomite Sam</figcaption></figure></a></div>
                     </div>
                 </div>
             </div>
-    </section>
+        </section>
+    </main>
 
+    <footer class="site-footer">
+        <div class="container">
+            <span>Copyright © Kevin Baumann 2027</span>
+            <ul class="footer-links">
+                <li><a href="index.html#portfolio">Work</a></li>
+                <li><a href="/CV_Kevin Baumann.pdf" download="resume">Resume</a></li>
+                <li><a href="https://github.com/baumannkev" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/kevinbau/" target="_blank" rel="noopener">LinkedIn</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <a class="to-top" href="#page-top" aria-label="Back to top"><i class="fa fa-chevron-up"></i></a>
 
     <script src="assets/bootstrap/js/bootstrap.min.js"></script>
-    <script src="assets/js/bs-init.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
-    <script src="assets/js/freelancer.js"></script>
-
-    <script>
-        // set up text to print, each item in array is new line
-        var aText = new Array(
-            "Kevin Baumann"
-        );
-        var iSpeed = 100; // time delay of print out
-        var iIndex = 0; // start printing array at this posision
-        var iArrLength = aText[0].length; // the length of the text array
-        var iScrollAt = 20; // start scrolling up at this many lines
-
-        var iTextPos = 0; // initialise text position
-        var sContents = ''; // initialise contents variable
-        var iRow; // initialise current row
-
-        function typewriter() {
-            sContents = ' ';
-            iRow = Math.max(0, iIndex - iScrollAt);
-            var destination = document.getElementById("typedtext");
-
-            while (iRow < iIndex) {
-                sContents += aText[iRow++] + '<br />';
-            }
-            destination.innerHTML = sContents + aText[iIndex].substring(0, iTextPos) + "_";
-            if (iTextPos++ == iArrLength) {
-                iTextPos = 0;
-                iIndex++;
-                if (iIndex != aText.length) {
-                    iArrLength = aText[iIndex].length;
-                    setTimeout("typewriter()", 500);
-                }
-            } else {
-                setTimeout("typewriter()", iSpeed);
-            }
-        }
-        typewriter();
-    </script>
-
-
+    <script src="assets/js/site.js"></script>
 </body>
 
 </html>
