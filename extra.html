@@ -460,51 +460,6 @@
         typewriter();
     </script>
 
-    <script>
-
-        $(function () {
-            $(".btnSubmit").click(function (e) {
-                event.preventDefault(event);
-                var name = $("#firstName").val().trim();
-                var email = $("#email").val().trim();
-                var phone = $("#phone").val().trim();
-                var subject = "Message to Kevin Baumann";
-                var message = $("#message").val();
-
-                console.log("Name: ", name);
-                console.log("Email: ", email);
-                console.log("Phone: ", phone);
-                console.log("Message: ", message);
-
-                if ((email && name && subject && message && phone) !== "") {
-                    document.getElementById("confirm-message").innerHTML = "Message succesfully sent!!";
-                }
-                sendEmail(name, email, subject, message, phone);
-
-            });
-        });
-
-        function sendEmail(name, email, subject, message, phone) {
-            Email.send({
-                Host: "smtp.gmail.com",
-                Username: 'baumannkev@gmail.com',
-                Password: "aipodisikqqzckav",
-                To: "baumannkev@gmail.com",
-                // To: "nuestrasaludinfo@gmail.com",
-                From: email,
-                Subject: subject,
-                Body: `<p> ${name} sent a message!</p></br>
-            <div style="text-align:center">
-                <h2>Phone: ${phone}</h2>
-              <h2 style="text-align:center">Message:</h2></br>
-              <div><h3 style="text-align:center"></h3><h4>${message}</h4></div>
-              </div>
-            </div>`,
-            });
-        }
-
-    </script>
-    <script src="https://smtpjs.com/v3/smtp.js"></script>
 
 </body>
 
